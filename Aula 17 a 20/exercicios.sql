@@ -8,11 +8,11 @@ select * from clientes order by nome desc;
 
 #exercicio 3
 
-select * from clientes order by idade asc;
+select nome, idade from clientes order by idade asc;
 
 #exercicio 4
 
-select * from clientes order by idade desc;
+select nome, idade from clientes order by idade desc;
 
 #exercicio 5
 
