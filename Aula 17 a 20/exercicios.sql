@@ -32,7 +32,7 @@ select distinct cidade from clientes order by cidade asc;
 
 #exercicio 9
 
-select * from clientes order by nome asc limit 10;
+select nome, cidade, idade from clientes order by nome asc limit 10;
 
 #exercicio 10
 
